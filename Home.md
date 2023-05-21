@@ -10,6 +10,6 @@ Um código feito para usar o [ImageMagick](https://imagemagick.org/) para cortar
   
   [~~_7zip_~~](https://www.7-zip.org/download.html)
   
-  [~~Git~~](https://gitforwindows.org/)
+  [~~_Git_~~](https://gitforwindows.org/)
 
   ⚠️ *Exceto o `Windows 10 1809 (17763) x64` as outras opções são baixadas para você.*
